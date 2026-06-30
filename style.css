@@ -1,0 +1,17 @@
+body{
+    background-color: beige;
+    color: black;
+}
+section{
+    margin-bottom: 20px;
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+div{
+    margin: 5px 0;
+    padding: 5px;
+    border: 1px solid #eee;
+}
+input{
+    padding: 5px;
+}
